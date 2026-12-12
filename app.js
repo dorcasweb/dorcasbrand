@@ -28,7 +28,7 @@ const REV_OTHERS = [
 ];
 const FAQ_COMMON = [
   { q: 'Which platforms do you work in?', a: 'Klaviyo is my home base. I also work in HubSpot, Mailchimp, ActiveCampaign, ConvertKit, Drip, Omnisend, GoHighLevel, MailerLite, Brevo, Keap and Kajabi, and I connect them to Shopify, WooCommerce and WordPress stores and sites.' },
-  { q: 'How fast can you deliver?', a: 'Typically 48 to 72 hours per brief. Rush delivery is possible. Ask me when we talk.' },
+  { q: 'How fast can you deliver?', a: 'Individual emails and campaign builds take 48 to 72 hours, counted from a complete brief and platform access. Flows, segmentation and reporting get a delivery date agreed when we scope them. Rush delivery is possible. Ask me when we talk.' },
   { q: 'Can we start with a small project?', a: 'Yes. Many clients begin with one email or one flow, then extend once they are happy.' }
 ];
 const FAQ = {
@@ -198,6 +198,28 @@ const R = {
     ['Updates, not interruptions', 'A short note at each milestone. If something blocks the work, I tell you early.'],
     ['Brand-true, every send', 'Designed from the client site and guidelines, so emails feel like their brand, not a template.'],
     ['Your name stays on top', 'White-label, NDA-friendly, and a non-solicitation clause whenever you want one.']
+  ].map((s) => card(s[0], s[1])).join(''),
+  deliverables: () => [
+    ['Email templates', 'On-brand, mobile-first templates designed in Figma and built in the client platform, ready to reuse.', '48 to 72 hours'],
+    ['Campaign builds', 'Promos, launches and newsletters designed, built, tested and ready to schedule.', '48 to 72 hours'],
+    ['Welcome flows', 'The first emails a new subscriber gets, planned, designed and wired with the right triggers.', 'Dated at scoping'],
+    ['Abandoned-cart flows', 'Cart and checkout recovery flows with timing, content and exit conditions set up properly.', 'Dated at scoping'],
+    ['Post-purchase flows', 'Order follow-up, review and cross-sell emails that keep the customer after the first sale.', 'Dated at scoping'],
+    ['Segmentation', 'Lists and segments built on behaviour and purchase history, so each email goes to the right people.', 'Dated at scoping'],
+    ['Reporting', 'Clear performance reports your account managers can pass straight to clients.', 'Dated at scoping'],
+    ['Deliverability checks', 'Klaviyo Deliverability Certified: authentication, list hygiene and sender reputation reviewed.', 'Dated at scoping']
+  ].map((s) => `<div class="card"><span class="tg">${s[2]}</span><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join(''),
+  ptr: () => [
+    ['Education brand', 'Open rates were stuck at 38% and monthly email revenue at $40K, sent as one message to one list.', 'Behaviour-based segments, valuable educational content, and A/B tests that showed plain text beat designed templates.', 'Open rate up to 61%. Monthly email revenue $91K in 90 days.'],
+    ['Emerging bag brand: launch', 'A cold launch to about 800 subscribers, with no earlier launch to learn from.', 'A sequenced email and SMS pre-launch that told a story, plus a countdown landing page.', '71% of launch revenue came from email: $6,783 against $2,717 from other channels.'],
+    ['Emerging bag brand: list growth', 'A small list and only a two-week window before launch.', 'Social stories, factory pictures, an email referral program with points toward discounts, and a sign-up landing page.', 'List grew from 800 to 3,000 subscribers in two weeks.']
+  ].map((s) => `<div class="pr"><h4>${s[0]}</h4><dl><dt>The problem</dt><dd>${s[1]}</dd><dt>What I did</dt><dd>${s[2]}</dd><dt>The outcome</dt><dd class="o">${s[3]}</dd></dl></div>`).join(''),
+  team: () => [
+    ['Communication', 'In your usual channel, whether that is Slack, ClickUp or Asana. A short note at each milestone, and an early heads-up if anything blocks the work.'],
+    ['Project handover', 'You send the brief once. I gather the assets, links and approvals I need, and hand back a finished build with a short note on what was done.'],
+    ['Revisions', 'Revision rounds are agreed when we scope the project, so there are no surprises for you or your client.'],
+    ['Confidentiality', 'White-label by default. I sign your NDA before I see client material, I only contact your clients if you ask, and I am glad to sign a non-solicitation clause.'],
+    ['Delivery', 'Links, previews, mobile rendering and segmentation are tested before handover. It arrives built in the client platform, ready to schedule under your name.']
   ].map((s) => card(s[0], s[1])).join(''),
   skills: () => [
     ['Email design', 'On-brand, mobile-first emails designed in Figma from your client brand guidelines.'],

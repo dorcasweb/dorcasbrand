@@ -321,3 +321,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-bet
 /* keep the last row the same size as the others */
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:28px 24px}.gal>article{flex:none}
 [data-flows] .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr))}[data-flows] .grid>*{flex:none}
+
+/* agency deliverables, turnaround, problem-outcome */
+.card .tg{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--sand);color:var(--green);border-radius:999px;padding:5px 12px}
+.tat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px}
+.tat .tt{background:var(--green);color:var(--cream);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.tat .tt b{font-family:Fraunces,serif;font-size:26px;font-weight:600;line-height:1.1}
+.tat .tt span{font-size:15px;opacity:.9;line-height:1.5}
+.ptr{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:28px}
+.ptr .pr{background:var(--white);border-radius:20px;padding:26px}
+.ptr h4{font-family:Fraunces,serif;font-size:22px;margin:0 0 14px}
+.ptr dt{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--coral);margin-top:12px}
+.ptr dd{margin:4px 0 0;font-size:15px;line-height:1.5}
+.ptr dd.o{font-weight:700;color:var(--green)}
