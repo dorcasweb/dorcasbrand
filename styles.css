@@ -359,3 +359,31 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-bet
 .fr .ar2{display:flex;align-items:center;justify-content:center;width:0;position:relative;z-index:1;color:var(--ink)}
 .fr .ar2{font-size:0}
 @media(max-width:560px){.fx{grid-template-columns:1fr}.fr{flex-direction:column}}
+
+/* automation case studies */
+.acs{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.ac{background:var(--white);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:12px;transition:transform .3s,box-shadow .3s}
+.ac:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(27,26,23,.12)}
+.ac h3{font-size:26px;line-height:1.15}
+.ac p{font-size:15px;line-height:1.5;opacity:.85}
+.at,.tags.big{display:flex;flex-wrap:wrap;gap:8px}
+.at span,.tags.big span{font-size:13px;font-weight:600;border:1px solid rgba(27,26,23,.2);border-radius:999px;padding:5px 12px}
+.af{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:8px}
+.af em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:6px 12px}
+.af em.ok{background:var(--green);color:var(--cream)}
+.af em.wip{background:var(--butter);color:var(--ink)}
+.af .more{font-weight:700;display:inline-flex;align-items:center;gap:8px}
+.af .more i{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--butter);font-style:normal}
+.tags.big{margin:6px 0 4px}
+ol.wf{list-style:none;margin:18px 0 8px;padding:0;position:relative;display:flex;flex-direction:column;gap:0}
+.wfs{display:flex;gap:18px;position:relative;padding-bottom:24px}
+.wfs:not(:last-child):before{content:"";position:absolute;left:21px;top:46px;bottom:2px;width:2px;background:var(--sand)}
+.wfs i{flex:0 0 44px;height:44px;border-radius:50%;background:var(--green);color:var(--cream);display:grid;place-items:center;font:600 18px Fraunces,serif;font-style:normal}
+.wfs div{background:var(--white);border-radius:16px;padding:16px 20px;flex:1;display:flex;flex-direction:column;gap:4px}
+.wfs b{font-family:Fraunces,serif;font-size:19px}
+.wfs span{font-size:15px;line-height:1.5;opacity:.85}
+.wshot{margin:12px 0 8px}
+.wshot img{width:100%;height:auto;border-radius:18px;border:1px solid var(--sand);background:#fff}
+.wshot figcaption{font-size:14px;opacity:.75;margin-top:10px}
+.ac,.ac:hover{text-decoration:none;color:inherit}
+.ac h3,.ac p,.ac .more{text-decoration:none}
