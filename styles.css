@@ -420,3 +420,18 @@ ol.wf{list-style:none;margin:18px 0 8px;padding:0;position:relative;display:flex
 .ac .more i{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#D9EC5A;font-style:normal}
 @media(max-width:560px){.sec.autos{border-radius:28px;margin:16px 8px;padding:44px 0}.autos .acs{grid-template-columns:1fr}.autos .ac{padding:24px}.autos .ac h3{font-size:25px}}
 @media(max-width:860px){.dd{display:none}}
+
+/* brands: audit and retention */
+.aud{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.ad{border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:14px;background:var(--white)}
+.ad.paid{background:var(--sand)}
+.ad h3{font-size:28px;line-height:1.15}
+.ad p{line-height:1.5;opacity:.88}
+.ad ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.ad li{position:relative;padding-left:22px;font-size:15px}
+.ad li:before{content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;border-radius:50%;background:var(--coral)}
+.ad .tg{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--green);color:var(--cream);border-radius:999px;padding:6px 14px}
+.ad.paid .tg{background:var(--ink)}
+.ad .btn{align-self:flex-start;margin-top:auto}
+ul.ret{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+ul.ret li{background:rgba(246,242,234,.12);border:1px solid rgba(246,242,234,.25);border-radius:999px;padding:8px 16px;font-size:15px}
