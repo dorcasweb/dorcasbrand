@@ -334,3 +334,28 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-bet
 .ptr dt{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--coral);margin-top:12px}
 .ptr dd{margin:4px 0 0;font-size:15px;line-height:1.5}
 .ptr dd.o{font-weight:700;color:var(--green)}
+
+/* service catalogue, engagement options, trial */
+.cat{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.cc{background:var(--white);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.cc h3{font-size:24px;line-height:1.15}
+.cc p{font-size:15px;line-height:1.5;opacity:.85}
+.cc ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.cc li{position:relative;padding-left:22px;font-size:15px;line-height:1.4}
+.cc li:before{content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;border-radius:50%;background:var(--coral)}
+.cc .tg{align-self:flex-start;margin-top:auto;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--sand);color:var(--green);border-radius:999px;padding:6px 12px}
+.trial{margin-top:28px;background:var(--green);color:var(--cream);border-radius:24px;padding:36px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.trial>div{flex:1 1 420px}
+.trial h3{font-family:Fraunces,serif;font-size:32px;line-height:1.1;margin:6px 0 10px}
+.trial p{opacity:.9;line-height:1.55;max-width:640px}
+
+/* brands: proof strip and problem-solution */
+.fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}
+.fr{display:flex;align-items:stretch;gap:0;background:var(--white);border-radius:18px;overflow:hidden}
+.fr .pb,.fr .sl{flex:1;padding:20px 22px;font-size:17px;line-height:1.35;font-family:Fraunces,serif;font-weight:600;display:flex;flex-direction:column;gap:6px}
+.fr span{font:700 11px 'DM Sans',sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--coral)}
+.fr .sl{background:var(--green);color:var(--cream)}
+.fr .sl span{color:var(--butter)}
+.fr .ar2{display:flex;align-items:center;justify-content:center;width:0;position:relative;z-index:1;color:var(--ink)}
+.fr .ar2{font-size:0}
+@media(max-width:560px){.fx{grid-template-columns:1fr}.fr{flex-direction:column}}

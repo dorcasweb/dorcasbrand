@@ -190,6 +190,15 @@ const R = {
   hire: hireHtml,
   'faq-brands': () => faqHtml(FAQ.brands),
   'faq-agencies': () => faqHtml(FAQ.agencies),
+  proof: () => [['71%', 'of one launch\'s revenue came from email'], ['800 to 3,000', 'subscribers grown in two weeks, before a launch'], ['6+ years', 'of email marketing experience']].map((s) => `<div class="stat"><div class="n">${s[0]}</div><div class="l">${s[1]}</div></div>`).join(''),
+  fix: () => [
+    ['Visitors leave without buying', 'Browse and cart abandonment automation'],
+    ['Customers purchase only once', 'Post-purchase and replenishment flows'],
+    ['Subscribers are not converting', 'Welcome series and segmentation'],
+    ['Revenue depends heavily on paid ads', 'Retention and email campaign strategy'],
+    ['Emails are not reaching inboxes', 'Deliverability audit'],
+    ['Customers become inactive', 'Win-back campaigns']
+  ].map((s) => `<div class="fr"><div class="pb"><span>The problem</span>${s[0]}</div><div class="ar2">&rarr;</div><div class="sl"><span>What I build</span>${s[1]}</div></div>`).join(''),
   stats: () => [['124', 'Upwork jobs completed', 124], ['1,450+', 'Hours delivered on Upwork', 1450], ['4', 'Klaviyo certifications, plus 2 from HubSpot', 4], ['2024', 'Email template designer at Ecom Luxx, a Shopify agency, since August', 0]].map((s) => `<div class="stat"><div class="n" ${s[2] ? `data-count="${s[2]}" data-suffix="${s[0].endsWith('+') ? '+' : ''}"` : ''}>${s[0]}</div><div class="l">${s[1]}</div></div>`).join(''),
   getting: () => [
     ['One brief, then I run with it', 'You send the brief once. I take it from design to a tested build without daily check-ins.'],
@@ -200,15 +209,17 @@ const R = {
     ['Your name stays on top', 'White-label, NDA-friendly, and a non-solicitation clause whenever you want one.']
   ].map((s) => card(s[0], s[1])).join(''),
   deliverables: () => [
-    ['Email templates', 'On-brand, mobile-first templates designed in Figma and built in the client platform, ready to reuse.', '48 to 72 hours'],
-    ['Campaign builds', 'Promos, launches and newsletters designed, built, tested and ready to schedule.', '48 to 72 hours'],
-    ['Welcome flows', 'The first emails a new subscriber gets, planned, designed and wired with the right triggers.', 'Dated at scoping'],
-    ['Abandoned-cart flows', 'Cart and checkout recovery flows with timing, content and exit conditions set up properly.', 'Dated at scoping'],
-    ['Post-purchase flows', 'Order follow-up, review and cross-sell emails that keep the customer after the first sale.', 'Dated at scoping'],
-    ['Segmentation', 'Lists and segments built on behaviour and purchase history, so each email goes to the right people.', 'Dated at scoping'],
-    ['Reporting', 'Clear performance reports your account managers can pass straight to clients.', 'Dated at scoping'],
-    ['Deliverability checks', 'Klaviyo Deliverability Certified: authentication, list hygiene and sender reputation reviewed.', 'Dated at scoping']
-  ].map((s) => `<div class="card"><span class="tg">${s[2]}</span><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join(''),
+    ['Email production', 'Template and campaign design in Figma, built in the client platform, with copy written alongside you when needed.', ['Campaign design and builds', 'Figma email designs', 'Reusable email templates', 'Copy written with you or around yours'], '48 to 72 hours'],
+    ['Lifecycle marketing', 'The automated emails that earn while you sleep, planned and wired with the right triggers.', ['Welcome flows', 'Abandoned-cart flows', 'Post-purchase flows', 'Win-back flows'], 'Delivery date agreed at scoping'],
+    ['CRM automation', 'Workflows in the platforms your clients already use, such as HubSpot and GoHighLevel.', ['Pipeline setup', 'Workflow setup', 'Lead nurturing sequences', 'Segmentation and tagging'], 'Delivery date agreed at scoping'],
+    ['Technical implementation', 'The behind-the-scenes setup that makes the emails land and track properly.', ['Platform migrations', 'Platform and store integrations', 'Forms and tracking', 'Deliverability checks: authentication, list hygiene, sender reputation'], 'Delivery date agreed at scoping'],
+    ['Ongoing support', 'A steady hand on the calendar once the first project goes well.', ['Monthly campaigns', 'Performance reporting for clients', 'Flow upkeep and testing'], 'Agreed in a monthly scope']
+  ].map((s) => `<div class="cc"><h3>${s[0]}</h3><p>${s[1]}</p><ul>${s[2].map((x) => `<li>${x}</li>`).join('')}</ul><span class="tg">${s[3]}</span></div>`).join(''),
+  engage: () => [
+    ['Project-based support', 'Individual campaigns, flows or CRM automation projects, scoped with a clear deliverable and a delivery date.'],
+    ['Overflow support', 'Flexible extra capacity when your internal team is busy, so client work never waits for a free designer or builder.'],
+    ['Monthly partnership', 'Recurring, dedicated email and automation support for your clients, with a steady calendar and reporting.']
+  ].map((s, n) => `<div class="card"><span class="tg">Option ${n + 1}</span><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join(''),
   ptr: () => [
     ['Education brand', 'Open rates were stuck at 38% and monthly email revenue at $40K, sent as one message to one list.', 'Behaviour-based segments, valuable educational content, and A/B tests that showed plain text beat designed templates.', 'Open rate up to 61%. Monthly email revenue $91K in 90 days.'],
     ['Emerging bag brand: launch', 'A cold launch to about 800 subscribers, with no earlier launch to learn from.', 'A sequenced email and SMS pre-launch that told a story, plus a countdown landing page.', '71% of launch revenue came from email: $6,783 against $2,717 from other channels.'],
@@ -219,6 +230,7 @@ const R = {
     ['Project handover', 'You send the brief once. I gather the assets, links and approvals I need, and hand back a finished build with a short note on what was done.'],
     ['Revisions', 'Revision rounds are agreed when we scope the project, so there are no surprises for you or your client.'],
     ['Confidentiality', 'White-label by default. I sign your NDA before I see client material, I only contact your clients if you ask, and I am glad to sign a non-solicitation clause.'],
+    ['Working style', 'I follow each client\'s brand guidelines and your existing processes, and I work independently or alongside your internal team, whichever suits the project.'],
     ['Delivery', 'Links, previews, mobile rendering and segmentation are tested before handover. It arrives built in the client platform, ready to schedule under your name.']
   ].map((s) => card(s[0], s[1])).join(''),
   skills: () => [
