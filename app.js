@@ -6,7 +6,7 @@ const SITE = {
   upwork: 'https://www.upwork.com/freelancers/~011b13b7426bd68f45',
   peopleperhour: 'https://www.peopleperhour.com/freelancer/marketing-seo/dorcas-oni-email-marketing-expert-social-zznaxzvx',
   facebook: '',      // your Facebook page or profile URL
-  booking: ''        // your Cal.com booking link
+  booking: 'https://cal.com/titlopedorcas/30min'
 };
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -139,14 +139,14 @@ const aboutHtml = (agency) => `<div class="eyebrow ab-top">About me</div>
   <p>${SHARED_ABOUT} Today I work remotely with ecommerce brands and agencies, wherever they are based.</p></div>
  <div class="b-photo"><img src="img/dorcas-about.jpg" alt="Titilope Dorcas Oni" width="640" height="800" loading="lazy"><span class="rw"><i></i>Remote &middot; Worldwide</span></div>
  <div class="b-stats"><div class="s"><b data-count="6" data-suffix="+">6+</b><span>years designing and building for email</span></div><div class="s"><b data-count="150">150</b><span>Upwork jobs completed</span></div><div class="s"><b data-count="100" data-suffix="%">100%</b><span>Job Success Score on Upwork</span></div><div class="s"><b data-count="7">7</b><span>certifications, 4 from Klaviyo and 3 from HubSpot</span></div></div>
- <div class="b-cta"><div class="eyebrow">Work with me</div><p>Not sure where to start? The first call is free, and there is no pressure.</p><a class="btn" href="#" data-go="hire">Book a free call <span class="go">&#8599;</span></a></div>
+ <div class="b-cta"><div class="eyebrow">Work with me</div><p>Not sure where to start? The first call is free, and there is no pressure.</p><a class="btn" href="https://cal.com/titlopedorcas/30min" target="_blank" rel="noopener">Book a free call <span class="go">&#8599;</span></a></div>
  <div class="b-tools"><div class="eyebrow">What I build with</div><h3>The right platform for your team, not mine.</h3><div class="tg">${TOOLS.map((t) => `<span>${t}</span>`).join('')}</div></div>
  <div class="b-cred"><div class="eyebrow">Credentials</div>${CERTS.map((c) => `<div class="cr"><b>${c}</b><small>Certified</small></div>`).join('')}</div>
 </div>`;
 
 function talkBtns() {
   const b = [`<a class="btn coral" href="mailto:${SITE.email}">Email me</a>`];
-  b.push(`<a class="btn light" href="#" data-go="hire">Book a free call</a>`);
+  b.push(`<a class="btn light" href="https://cal.com/titlopedorcas/30min" target="_blank" rel="noopener">Book a free call</a>`);
   return b.join('');
 }
 function hireHtml() {
@@ -159,7 +159,7 @@ function hireHtml() {
     ['Instagram', '@techiedorcas', SITE.instagram]
   ].filter((c) => c[2]).map((c) => `<a href="${c[2]}"><strong>${c[0]}</strong><small>${c[1]}</small></a>`).join('');
   const bookBtn = SITE.booking
-    ? `<a class="btn coral" href="${SITE.booking}">Choose a time <span class="ar">&rarr;</span></a>`
+    ? `<a class="btn coral" href="${SITE.booking}" target="_blank" rel="noopener">Choose a time <span class="ar">&rarr;</span></a>`
     : `<a class="btn coral" href="mailto:${SITE.email}?subject=Free%20intro%20call">Email me to book <span class="ar">&rarr;</span></a>`;
   return `<div class="hire"><div><div class="head">${portrait()}<div class="eyebrow">Hire me</div></div><h2 class="h2" style="font-size:clamp(28px,4vw,40px)">Hire me wherever you are most comfortable.</h2><p>Pick the channel you already use. Every route reaches me directly, and I reply as soon as I can.</p><div class="ch">${ch}</div></div><div class="book"><div class="eyebrow" style="color:var(--butter)">Book a call directly</div><h3>Free 30-minute intro call</h3><p>Tell me about your project and I will tell you honestly how I can help. No pitch.</p>${bookBtn}<p style="font-size:14px;opacity:.8">Prefer email? Write to ${SITE.email}.</p></div></div>`;
 }
@@ -187,7 +187,7 @@ const R = {
     ['Deliverability', 'Authentication, list hygiene and account health, so your emails reach the inbox.'],
     ['Ongoing retention management', 'Monthly strategy, reporting, testing and optimisation, run for you.']
   ].map((s) => card(s[0], s[1])).join(''),
-  audit: () => `<div class="ad free"><span class="tg">Free</span><h3>Initial email marketing review</h3><p>A short written review of your current setup, with the first things I would fix.</p><ul><li>Your existing email flows</li><li>How you collect subscribers</li><li>The biggest missed retention opportunity I can spot</li></ul><a class="btn coral" href="#" data-go="hire">Request a free review <span class="ar">&rarr;</span></a></div><div class="ad paid"><span class="tg">Paid</span><h3>Comprehensive account audit</h3><p>A full analysis of your account with a prioritised action plan, scoped and quoted after the free review.</p><ul><li>Existing email flows</li><li>Subscriber collection methods</li><li>Customer segmentation</li><li>Campaign performance</li><li>Missed retention opportunities</li><li>Potential deliverability problems</li></ul><a class="btn" href="#" data-go="hire">Ask about a full audit</a></div>`,
+  audit: () => `<div class="ad free"><span class="tg">Free</span><h3>Initial email marketing review</h3><p>A short written review of your current setup, with the first things I would fix.</p><ul><li>Your existing email flows</li><li>How you collect subscribers</li><li>The biggest missed retention opportunity I can spot</li></ul><a class="btn coral" href="mailto:${SITE.email}?subject=Free%20email%20review%20request">Request a free review <span class="ar">&rarr;</span></a></div><div class="ad paid"><span class="tg">Paid</span><h3>Comprehensive account audit</h3><p>A full analysis of your account with a prioritised action plan, scoped and quoted after the free review.</p><ul><li>Existing email flows</li><li>Subscriber collection methods</li><li>Customer segmentation</li><li>Campaign performance</li><li>Missed retention opportunities</li><li>Potential deliverability problems</li></ul><a class="btn" href="mailto:${SITE.email}?subject=Full%20email%20audit%20enquiry">Ask about a full audit</a></div>`,
   retention: () => ['Monthly email strategy', 'Campaign calendar planning', 'Copywriting and design', 'Automation optimisation', 'A/B testing', 'Segmentation', 'Performance reporting'].map((x) => `<li>${x}</li>`).join(''),
   talkbtns: talkBtns,
   'process-brands': () => [['Discovery and brief', 'We align on goals, audience, brand and platform.'], ['Design and creative direction', 'I design the emails to your brand and your offer.'], ['Review and refinement', 'You give feedback, I refine until it is right.'], ['Final delivery', 'Built and tested in your platform, ready to send.']].map(pstep).join(''),
